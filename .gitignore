@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+models/*.pkl
+*.xlsx
+.streamlit/secrets.toml
+venv/
+.env
